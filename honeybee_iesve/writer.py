@@ -367,7 +367,7 @@ def model_to_gem(model, project_info=None, convert_room_ids=True):
         model.convert_to_units('Meters')
     # remove degenerate geometry within native IESVE tolerance of 0.0001 meters
     try:
-        model.remove_degenerate_geometry(0.0001)
+        model.remove_degenerate_geometry(0.0001, preserve_colinear=True)
     except ValueError:
         error = 'Failed to remove degenerate Rooms.\nYour Model units system is: {}. ' \
             'Is this correct?'.format(original_model.units)
