@@ -24,10 +24,10 @@ def test_air_boundary():
     gem_str = model_to_gem(model)
     assert isinstance(gem_str, str)
     ab_str = '4 2\n' \
+        '   11.000000    3.000000\n' \
         '   0.000000    3.000000\n' \
         '   0.000000    0.000000\n' \
-        '   11.000000    0.000000\n' \
-        '   11.000000    3.000000\n'
+        '   11.000000    0.000000\n'
     assert ab_str in gem_str
 
 
